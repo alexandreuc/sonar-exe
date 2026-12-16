@@ -1,9 +1,9 @@
-# Minerador de Ofertas — downloads
+# Sonar — download
 
-Aqui ficam só os instaladores (`.exe`) do Minerador de Ofertas. O código fica em outro repositório, privado.
-
-**Baixar a versão mais recente:** abra [Releases](../../releases/latest) e clique em **MineradorDeOfertas.exe**.
+**[Baixar o Sonar 0.7.0](https://github.com/alexandreuc/sonar-exe/raw/v0.7.0/Sonar.exe)**
 
 Não precisa instalar: é só abrir. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
-A partir da versão 0.4.0, o próprio app verifica e instala atualizações: **Configurações → Verificar atualizações**.
+Só é preciso baixar uma vez em cada computador. Depois disso o Sonar se atualiza sozinho.
+
+**Novidades da 0.7.0:** novas regras da mentoria (quiz, e-commerce, nichos proibidos, validação de 5 dias) e atualização automática.

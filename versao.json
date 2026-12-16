@@ -1,0 +1,8 @@
+{
+ "version": "0.7.0",
+ "url": "https://raw.githubusercontent.com/alexandreuc/sonar-exe/v0.7.0/Sonar.exe",
+ "sha256": "b7c59d0d970079e4fa9458a152197a706c39996c4ab20fd7838a826e2be873c3",
+ "size": 71743484,
+ "notes": "novas regras da mentoria (quiz, e-commerce, nichos proibidos, validação de 5 dias) e atualização automática.",
+ "date": "2026-12-16"
+}
