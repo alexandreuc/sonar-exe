@@ -1,8 +1,8 @@
 {
- "version": "0.7.0",
- "url": "https://raw.githubusercontent.com/alexandreuc/sonar-exe/v0.7.0/Sonar.exe",
- "sha256": "b7c59d0d970079e4fa9458a152197a706c39996c4ab20fd7838a826e2be873c3",
- "size": 71743484,
- "notes": "novas regras da mentoria (quiz, e-commerce, nichos proibidos, validação de 5 dias) e atualização automática.",
+ "version": "0.7.1",
+ "url": "https://raw.githubusercontent.com/alexandreuc/sonar-exe/v0.7.1/Sonar.exe",
+ "sha256": "1e88ec9fe209181ed52165388790b3d2e3f1ce448c392f947125c65804814431",
+ "size": 71743242,
+ "notes": "fechar a janela agora fecha o Sonar de verdade (para deixar aberto, minimize) e a busca por versão nova acontece só ao abrir.",
  "date": "2026-12-16"
 }
